@@ -53,8 +53,7 @@ That's it: the app is updated and your settings are kept, because the zip doesn'
 | "already running" message | The app is already open. Use its icon next to the clock (Exit), then start it again. |
 
 ## Linux (work in progress)
-**The Linux version is still a work in progress:** it hasn't been tested on a real Linux PC yet, so expect rough edges,
-and please report what does or doesn't work.
+**The Linux version is still a work in progress.** Please report what does or doesn't work.
 
 Unzip it, then in a terminal in the **MaplestoryTracker** folder: `chmod +x MaplestoryTracker` once, and
 `./MaplestoryTracker` to run it. Settings are saved in that folder too; to update, unzip the new version over it.
